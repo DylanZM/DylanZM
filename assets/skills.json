@@ -7,6 +7,6 @@
     { "label": "React / Next.js", "value": 88 },
     { "label": "Python", "value": 80 },
     { "label": "Astro / Vite", "value": 78 },
-    { "label": "TUI / CLI", "value": 70 }
+    { "label": "TUI / CLI", "value": 35 }
   ]
 }
