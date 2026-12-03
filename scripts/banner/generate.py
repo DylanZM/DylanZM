@@ -41,19 +41,16 @@ YAML_ROWS = [
     (1, "subject", "Dylan Zarzuela"),
     (1, "role", "Junior Programmer · Web Developer"),
     (1, "origin", "Remote / Online"),
-    (1, "focus", "JavaScript · TypeScript · React · Next.js"),
-    (1, "status", "Learning · Building · Shipping"),
+    (1, "focus", "TypeScript · Astro · Python · Go"),
+    (1, "status", "Building TUIs · Web apps · APIs"),
     (1, "toolchain", "Node.js · Vite · Astro · Tailwind"),
     (0, "stack", ""),
-    (1, "cloud", "Node.js · FastAPI · Flask"),
-    (1, "containers", "React · Next.js · Astro"),
-    (1, "iac", "Git · GitHub · Bash"),
-    (1, "observability", "VS Code · Neovim · Figma"),
-    (1, "automation", "JavaScript · TypeScript · Python"),
+    (1, "languages", "TypeScript · Python · Go · JavaScript"),
+    (1, "frontend", "Astro · React · Tailwind · HTML/CSS"),
+    (1, "backend", "Node.js · FastAPI · Flask · PHP"),
     (0, "contact", ""),
-    (1, "linkedin", "/in/dylanzm"),
     (1, "github", "DylanZM"),
-    (1, "timezone", "UTC-3"),
+    (1, "email", "dylanleandro31@gmail.com"),
 ]
 
 THEMES = {
@@ -340,7 +337,7 @@ def render_svg(
         'aria-labelledby="title desc">',
         "<title id=\"title\">Dylan Zarzuela's live system profile</title>",
         '<desc id="desc">Animated terminal profile with a dithered portrait and '
-        "DevOps tool silhouettes.</desc>",
+        "web dev tool silhouettes.</desc>",
         "<defs>",
         '<filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">'
         f'<feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="{t["shadow"]}" '
