@@ -38,22 +38,22 @@ PREFERRED_LOGO_ORDER = ("linux", "kubernetes")
 
 YAML_ROWS = [
     (0, "profile", ""),
-    (1, "subject", "Maria Claudia"),
-    (1, "role", "DevOps Engineer"),
-    (1, "origin", "Rosario, Argentina"),
-    (1, "focus", "CI/CD · Cloud Native · IaC"),
-    (1, "status", "Automatizacion · Escalado · Despliegue"),
-    (1, "toolchain", "Terraform · Helm · GitHub Actions"),
+    (1, "subject", "Dylan Zarzuela"),
+    (1, "role", "Junior Programmer · Web Developer"),
+    (1, "origin", "Remote / Online"),
+    (1, "focus", "JavaScript · TypeScript · React · Next.js"),
+    (1, "status", "Learning · Building · Shipping"),
+    (1, "toolchain", "Node.js · Vite · Astro · Tailwind"),
     (0, "stack", ""),
-    (1, "cloud", "AWS · Azure"),
-    (1, "containers", "Kubernetes · Docker · Helm"),
-    (1, "iac", "Terraform · Ansible"),
-    (1, "observability", "Prometheus · Datadog · Sentry"),
-    (1, "automation", "Python · Bash · JavaScript"),
+    (1, "cloud", "Node.js · FastAPI · Flask"),
+    (1, "containers", "React · Next.js · Astro"),
+    (1, "iac", "Git · GitHub · Bash"),
+    (1, "observability", "VS Code · Neovim · Figma"),
+    (1, "automation", "JavaScript · TypeScript · Python"),
     (0, "contact", ""),
-    (1, "linkedin", "/in/mcperezes"),
-    (1, "github", "macu-dev"),
-    (1, "timezone", "UTC-3 · Rosario"),
+    (1, "linkedin", "/in/dylanzm"),
+    (1, "github", "DylanZM"),
+    (1, "timezone", "UTC-3"),
 ]
 
 THEMES = {
@@ -64,9 +64,9 @@ THEMES = {
         "line":    "#25344C",
         "muted":   "#8291A8",
         "text":    "#F0E6F0",
-        "portrait":"#F78CA0",   # city pop pink
-        "chrome":  "#C9B1D9",   # city pop lavender
-        "accent":  "#F78CA0",
+        "portrait":"#7B68EE",   # city pop purple
+        "chrome":  "#C7A4F5",   # city pop lavender
+        "accent":  "#7B68EE",
         "shadow":  "#02050B",
     },
     "light": {
@@ -76,9 +76,9 @@ THEMES = {
         "line":    "#F0C0CE",
         "muted":   "#9B7B8A",
         "text":    "#2D1A24",
-        "portrait":"#E05F80",
-        "chrome":  "#7B5EA7",
-        "accent":  "#E05F80",
+        "portrait":"#7B68EE",
+        "chrome":  "#C7A4F5",
+        "accent":  "#7B68EE",
         "shadow":  "#D4A0B0",
     },
 }
@@ -338,7 +338,7 @@ def render_svg(
         '<svg xmlns="http://www.w3.org/2000/svg" '
         f'width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
         'aria-labelledby="title desc">',
-        "<title id=\"title\">Maria Claudia's live system profile</title>",
+        "<title id=\"title\">Dylan Zarzuela's live system profile</title>",
         '<desc id="desc">Animated terminal profile with a dithered portrait and '
         "DevOps tool silhouettes.</desc>",
         "<defs>",
@@ -473,7 +473,7 @@ def render_svg(
             f'stroke="{t["chrome"]}"/>',
             f'<text x="1062" y="111" text-anchor="middle" fill="{t["chrome"]}" '
             'font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" '
-            'font-weight="700">@macu-dev</text>',
+            'font-weight="700">@DylanZM</text>',
         ]
     )
 

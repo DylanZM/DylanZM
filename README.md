@@ -1,6 +1,16 @@
 <div align="center">
 
 <a href="https://github.com/DylanZM">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.v9.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.v9.svg">
+    <img src="assets/banner-light.v9.svg" width="960" alt="Perfil de Dylan Zarzuela">
+  </picture>
+</a>
+
+<br>
+
+<a href="https://github.com/DylanZM">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=26&amp;duration=2600&amp;pause=900&amp;color=7B68EE&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Dylan+Zarzuela+%E2%80%94+Junior+Programmer;JavaScript+%7C+TypeScript+%7C+Python+%7C+React;Web+Development+%7C+TUI+%7C+Clean+Code;Always+learning+and+building" alt="Animated banner with Dylan Zarzuela profile">
 </a>
 
