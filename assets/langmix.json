@@ -1,0 +1,12 @@
+{
+  "title": "Language Stack",
+  "_comment": "Values 0-100. Edit these and the Charts workflow redraws it.",
+  "axes": [
+    { "label": "JavaScript", "value": 90 },
+    { "label": "TypeScript", "value": 85 },
+    { "label": "Python", "value": 80 },
+    { "label": "HTML/CSS", "value": 85 },
+    { "label": "Go", "value": 55 },
+    { "label": "C#", "value": 60 }
+  ]
+}

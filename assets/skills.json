@@ -1,0 +1,12 @@
+{
+  "title": "Web Dev Skill Radar",
+  "_comment": "Self-rated, 0-100. Edit these and the Charts workflow redraws the radar.",
+  "axes": [
+    { "label": "JavaScript", "value": 90 },
+    { "label": "TypeScript", "value": 85 },
+    { "label": "React / Next.js", "value": 88 },
+    { "label": "Python", "value": 80 },
+    { "label": "Astro / Vite", "value": 78 },
+    { "label": "TUI / CLI", "value": 70 }
+  ]
+}
